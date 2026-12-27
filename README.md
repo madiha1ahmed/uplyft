@@ -25,9 +25,7 @@ Open http://localhost:5173. The `/demo` sample needs no keys or sign-in, only th
 | --- | --- | --- | --- |
 | **OpenAI** (required) | Starting the backend and every AI feature: rating, enhancing and tailoring | `OPENAI_API_KEY` | [OpenAI API keys](https://platform.openai.com/api-keys). Your account needs API credit and access to `gpt-6-luna`; set `OPENAI_MODEL` and `RESUME_PARSE_MODEL` to use another model. |
 | **Google OAuth** (required to sign in) | Signing in, which the live tools need | `GOOGLE_CLIENT_ID` (backend) and `VITE_GOOGLE_CLIENT_ID` (frontend), with the same value | [Google Cloud credentials](https://console.cloud.google.com/apis/credentials). Create a Web application client ID and add `http://localhost:5173` as an authorized JavaScript origin. |
-| JSearch on RapidAPI (optional) | Backup job search. The main search uses JobSpy, which needs no key. | `RAPIDAPI_KEY` | [JSearch](https://rapidapi.com/letscrape-6bRBa3QguO5/api/jsearch) |
 | Supabase Storage (optional) | Download links for resumes saved in Supabase | `SUPABASE_URL`, `SUPABASE_SERVICE_KEY`, `SUPABASE_BUCKET` (default `resumes`) | [Supabase](https://supabase.com/dashboard) project settings. Also run `pip install supabase`. |
-| Razorpay (optional) | Payments. Not needed while free access is on. | `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET` | [Razorpay dashboard](https://dashboard.razorpay.com) |
 
 For a local run, create these two files. Never commit them.
 
